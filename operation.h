@@ -3,5 +3,5 @@
 #define OPERATIONS_H
 
 int addition(int a, int b);
-
+float division(int a,int b);
 #endif
